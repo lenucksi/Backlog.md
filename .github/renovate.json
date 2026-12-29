@@ -9,18 +9,19 @@
 	],
 	"assignees": ["@lenucksi"],
 	"labels": ["dependencies"],
-	"schedule": ["before 4:00"],
 	"timezone": "Europe/Berlin",
 	"platformAutomerge": true,
 	"configMigration": true,
-	"dependencyDashboard": true,
-	"dependencyDashboardTitle": "Dependency Dashboard 🤖",
-	"dependencyDashboardOSVVulnerabilitySummary": "all",
+	"dependencyDashboard": {
+		"enabled": true,
+		"title": "Dependency Dashboard 🤖",
+		"osvVulnerabilitySummary": "all"
+	},
 	"prConcurrentLimit": 5,
 	"prCreation": "immediate",
 	"prHourlyLimit": 0,
 	"rangeStrategy": "bump",
-	"lockFileMaintenance": { "enabled": true },
+	"lockFileMaintenance": { "enabled": true, "schedule": ["at any time"] },
 	"minimumReleaseAge": "3 days",
 	"packageRules": [
 		{
