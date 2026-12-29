@@ -22,8 +22,14 @@
 	"prCreation": "immediate",
 	"prHourlyLimit": 0,
 	"rangeStrategy": "bump",
-	"lockFileMaintenance": { "enabled": true, "schedule": ["at any time"] },
-	"minimumReleaseAge": "3 days",
+	"lockFileMaintenance": {
+		"description": "A lock file has no release date, so Renovate would wait forever. bunfig.toml makes bun wait instead.",
+		"enabled": true,
+		"schedule": ["at any time"],
+		"minimumReleaseAge": null,
+		"automerge": true
+	},
+	"minimumReleaseAge": "36 hours",
 	"packageRules": [
 		{
 			"description": "Automerge non-major npm dependency updates",
